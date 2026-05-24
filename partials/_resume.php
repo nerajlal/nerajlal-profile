@@ -158,7 +158,7 @@
                     </div>
                     <p class="text-muted-foreground text-sm mt-1">Serve Techno Research | Kollam, Kerala | 2022 - 2024</p>
                     <ul class="list-disc list-outside pl-5 text-muted-foreground mt-3 space-y-2 text-sm leading-relaxed">
-                        <li>Spearheaded the development of comprehensive academic and internal web applications, optimizing database schemas to handle simulated high workloads.</li>
+                        <li>Spearheaded the development of comprehensive internal web portals and administrative applications, optimizing database schemas to handle concurrent production workloads.</li>
                         <li>Engineered core backend architectures using PHP and MySQL with a strict focus on data integrity models, secure user authentication, and relational database normalization.</li>
                     </ul>
                 </div>

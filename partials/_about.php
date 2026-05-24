@@ -38,8 +38,8 @@
 
         <div class="flex flex-wrap gap-2 pt-4">
           <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80">Full Stack Developer</div>
-          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80">ML Enthusiast</div>
-          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80">Hackathon Winner</div>
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80">AI Enthusiast</div>
+          <!-- <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80">Hackathon Winner</div> -->
           <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80">Open Source Contributor</div>
         </div>
       </div>
@@ -110,29 +110,29 @@
       <div class="text-center group animate-slide-up relative" style="animation-delay: 700ms">
         <div class="absolute inset-0 bg-primary/5 rounded-xl blur-xl group-hover:bg-primary/10 transition-colors opacity-0 group-hover:opacity-100"></div>
         <div class="relative z-10 p-4 rounded-xl group-hover:bg-card/30 transition-all duration-300">
-          <div class="text-3xl sm:text-4xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2 group-hover:scale-125 group-hover:animate-bounce-subtle transition-all duration-500">30+</div>
-          <div class="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm font-medium">Academic Projects</div>
+          <div class="text-3xl sm:text-4xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2 group-hover:scale-125 group-hover:animate-bounce-subtle transition-all duration-500">2+ Years</div>
+          <div class="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm font-medium">Professional Experience</div>
         </div>
       </div>
       <div class="text-center group animate-slide-up relative" style="animation-delay: 800ms">
         <div class="absolute inset-0 bg-primary/5 rounded-xl blur-xl group-hover:bg-primary/10 transition-colors opacity-0 group-hover:opacity-100"></div>
         <div class="relative z-10 p-4 rounded-xl group-hover:bg-card/30 transition-all duration-300">
-          <div class="text-3xl sm:text-4xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2 group-hover:scale-125 group-hover:animate-bounce-subtle transition-all duration-500">5+</div>
-          <div class="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm font-medium">Live Projects</div>
+          <div class="text-3xl sm:text-4xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2 group-hover:scale-125 group-hover:animate-bounce-subtle transition-all duration-500">10+</div>
+          <div class="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm font-medium">Production Projects</div>
         </div>
       </div>
       <div class="text-center group animate-slide-up relative" style="animation-delay: 900ms">
         <div class="absolute inset-0 bg-primary/5 rounded-xl blur-xl group-hover:bg-primary/10 transition-colors opacity-0 group-hover:opacity-100"></div>
         <div class="relative z-10 p-4 rounded-xl group-hover:bg-card/30 transition-all duration-300">
-          <div class="text-3xl sm:text-4xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2 group-hover:scale-125 group-hover:animate-bounce-subtle transition-all duration-500">20+</div>
-          <div class="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm font-medium">Technologies Used</div>
+          <div class="text-3xl sm:text-4xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2 group-hover:scale-125 group-hover:animate-bounce-subtle transition-all duration-500">15+</div>
+          <div class="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm font-medium">API & SaaS Integrations</div>
         </div>
       </div>
       <div class="text-center group animate-slide-up relative" style="animation-delay: 1000ms">
         <div class="absolute inset-0 bg-primary/5 rounded-xl blur-xl group-hover:bg-primary/10 transition-colors opacity-0 group-hover:opacity-100"></div>
         <div class="relative z-10 p-4 rounded-xl group-hover:bg-card/30 transition-all duration-300">
-          <div class="text-3xl sm:text-4xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2 group-hover:scale-125 group-hover:animate-bounce-subtle transition-all duration-500">3+</div>
-          <div class="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm font-medium">Hackathons Winned</div>
+          <div class="text-3xl sm:text-4xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2 group-hover:scale-125 group-hover:animate-bounce-subtle transition-all duration-500">99.9%</div>
+          <div class="text-muted-foreground group-hover:text-foreground/80 transition-colors text-sm font-medium">Uptime & Optimization</div>
         </div>
       </div>
     </div>

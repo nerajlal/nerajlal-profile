@@ -5,8 +5,7 @@
                 Skills & Expertise
             </h2>
             <p class="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                Full stack developer proficient in Java, PHP, and ML, with practical experience gained from academic,
-                self-learning, and real-world projects.
+                Full-Stack Engineer proficient in Laravel, PHP, React, and Java, with extensive experience designing scalable backends, multi-tenant architectures, and AI integrations.
             </p>
         </div>
 

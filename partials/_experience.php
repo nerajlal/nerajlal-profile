@@ -5,7 +5,7 @@
         Experience & Achievements
       </h2>
       <p class="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-        Practical experience from internships, real-world projects, and student leadership initiatives — building a strong foundation in full stack development.
+        A timeline of my professional career, focusing on backend optimization, SaaS development, and e-commerce applications.
       </p>
     </div>
 
@@ -147,7 +147,7 @@
             <ul class="space-y-2 mb-4">
               <li class="text-muted-foreground flex items-start gap-2">
                 <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-                Spearheaded the development of comprehensive academic and internal web applications, optimizing database schemas to handle simulated high workloads.
+                Spearheaded the development of comprehensive internal web portals and administrative applications, optimizing database schemas to handle concurrent production workloads.
               </li>
               <li class="text-muted-foreground flex items-start gap-2">
                 <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
@@ -223,7 +223,7 @@
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-primary mt-1 group-hover:scale-110 transition-transform"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
                 <div class="flex-1">
                   <h4 class="font-semibold mb-1">2nd Place - Coding & Debugging Challenge</h4>
-                  <p class="text-sm text-muted-foreground mb-1">Intercollege Event</p>
+                  <p class="text-sm text-muted-foreground mb-1">Regional Tech Competition</p>
                   <p class="text-xs text-muted-foreground">2022</p>
                 </div>
               </div>
