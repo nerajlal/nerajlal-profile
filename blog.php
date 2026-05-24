@@ -53,7 +53,7 @@ $posts = [
 
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <?php foreach ($posts as $id => $post): ?>
-                        <a href="post.php?id=<?php echo $id; ?>" class="block rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 overflow-hidden group">
+                        <a href="post?id=<?php echo $id; ?>" class="block rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 overflow-hidden group">
                             <div class="p-6">
                                 <h3 class="text-xl font-semibold mb-2 group-hover:text-primary transition-colors"><?php echo htmlspecialchars($post['title']); ?></h3>
                                 <p class="text-muted-foreground text-sm mb-4"><?php echo htmlspecialchars($post['date']); ?></p>

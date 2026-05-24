@@ -31,22 +31,40 @@
         <!-- Experience -->
         <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6">
             <h3 class="text-2xl font-semibold mb-4">Work Experience</h3>
-            <div class="space-y-6">
+            <div class="space-y-8">
                 <div>
-                    <h4 class="text-xl font-semibold">PHP Full Stack Developer</h4>
-                    <p class="text-muted-foreground">Task19 Technologies | Kollam, Kerala | 2025 - Present</p>
-                    <ul class="list-disc list-inside text-muted-foreground mt-2">
-                        <li>Developed and maintained web applications using PHP, Laravel, and Shopify's Liquid engine.</li>
-                        <li>Integrated third-party APIs and payment gateways.</li>
-                        <li>Managed application deployment on DigitalOcean.</li>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <h4 class="text-xl font-semibold">Full-Stack Engineer</h4>
+                        <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-secondary text-secondary-foreground self-start sm:self-center">Full-time</span>
+                    </div>
+                    <p class="text-muted-foreground text-sm mt-1">Task19 Technologies | Kerala | June 2025 - Present</p>
+                    <ul class="list-disc list-inside text-muted-foreground mt-3 space-y-1.5 text-sm">
+                        <li>Architected production-ready Shopify applications using Laravel and React, leveraging GraphQL and webhooks to reduce API overhead by 40% and server traffic load by 25%.</li>
+                        <li>Designed scalable e-commerce backend architectures using Laravel, enforcing clean code principles and custom integration logic to streamline performance for global enterprise clients.</li>
+                        <li>Integrated Gemini API to automate product descriptions and sentiment analysis, reducing merchant content creation time by 80% and significantly boosting workflow efficiency.</li>
+                        <li>DevOps & Performance: Managed deployment pipelines on DigitalOcean; optimized server-side caching and database indexing to maintain 99.9% uptime and sub-second response times.</li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="text-xl font-semibold">Java Full Stack Intern</h4>
-                    <p class="text-muted-foreground">QSpiders, Kochi | Kochi, Kerala | 2024 - 2025</p>
-                    <ul class="list-disc list-inside text-muted-foreground mt-2">
-                        <li>Developed responsive frontend interfaces with React.js.</li>
-                        <li>Integrated backend APIs using Spring Boot.</li>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <h4 class="text-xl font-semibold">PHP Developer</h4>
+                        <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-secondary text-secondary-foreground self-start sm:self-center">Full-time</span>
+                    </div>
+                    <p class="text-muted-foreground text-sm mt-1">Serve Techno Research | Kollam, Kerala | 2024 - 2025</p>
+                    <ul class="list-disc list-inside text-muted-foreground mt-3 space-y-1.5 text-sm">
+                        <li>Architected dynamic web applications and scalable backend APIs using Laravel, streamlining data flow between decoupled frontends and MySQL databases.</li>
+                        <li>Accelerated development velocity within an Agile environment by leveraging advanced AI workflows to refactor legacy PHP codebases, expand unit test coverage, and automate technical documentation.</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <h4 class="text-xl font-semibold">PHP Intern</h4>
+                        <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-secondary text-secondary-foreground self-start sm:self-center">Part-time</span>
+                    </div>
+                    <p class="text-muted-foreground text-sm mt-1">Serve Techno Research | Kollam, Kerala | 2022 - 2024</p>
+                    <ul class="list-disc list-inside text-muted-foreground mt-3 space-y-1.5 text-sm">
+                        <li>Spearheaded the development of comprehensive academic and internal web applications, optimizing database schemas to handle simulated high workloads.</li>
+                        <li>Engineered core backend architectures using PHP and MySQL with a strict focus on data integrity models, secure user authentication, and relational database normalization.</li>
                     </ul>
                 </div>
             </div>
@@ -59,11 +77,14 @@
                 <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">PHP</span>
                 <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">Laravel</span>
                 <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">Shopify</span>
-                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">Java</span>
-                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">Spring Boot</span>
                 <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">React</span>
+                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">GraphQL</span>
+                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">Gemini API</span>
                 <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">MySQL</span>
+                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">DigitalOcean</span>
                 <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">Git</span>
+                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">Agile</span>
+                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground">AI Workflows</span>
             </div>
         </div>
 
