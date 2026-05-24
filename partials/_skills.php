@@ -489,7 +489,7 @@
                 </div>
             </div>
             <!-- Soft Skills -->
-            <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-500 animate-scale-in group relative overflow-hidden"
+            <!-- <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-500 animate-scale-in group relative overflow-hidden"
                 style="animation-delay: 750ms;">
                 <div
                     class="absolute inset-0 bg-gradient-to-r from-transparent via-primary/10 to-transparent translate-x-[-100%] group-hover:animate-shimmer">
@@ -497,7 +497,6 @@
                 <div class="flex flex-col space-y-1.5 p-6 pb-4 relative z-10">
                     <h3 class="flex items-center gap-3 text-lg text-2xl font-semibold leading-none tracking-tight">
                         <div class="relative">
-                            <!-- Icon: Users -->
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                 stroke-linejoin="round"
@@ -568,7 +567,7 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </div> -->
         </div>
 
         <!-- Technology Tags -->

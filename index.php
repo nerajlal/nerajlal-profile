@@ -17,6 +17,7 @@
         <?php include 'partials/_skills.php'; ?>
         <?php include 'partials/_experience.php'; ?>
         <?php include 'partials/_projects.php'; ?>
+        <?php include 'partials/_shopify_apps.php'; ?>
         <?php include 'partials/_contact.php'; ?>
         <?php include 'partials/_testimonials.php'; ?>
         <?php 

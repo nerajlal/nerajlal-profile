@@ -41,6 +41,10 @@
             Projects
             <span class="absolute inset-x-0 bottom-0 h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
           </a>
+          <a href="#shopify-apps" class="text-foreground/80 hover:text-primary px-3 py-2 text-sm font-medium transition-colors relative group">
+            Shopify Apps
+            <span class="absolute inset-x-0 bottom-0 h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+          </a>
           <a href="#contact" class="text-foreground/80 hover:text-primary px-3 py-2 text-sm font-medium transition-colors relative group">
             Contact
             <span class="absolute inset-x-0 bottom-0 h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
@@ -84,6 +88,7 @@
         <a href="#skills" class="text-foreground/80 hover:text-primary hover:bg-primary/10 block px-3 py-2 text-base font-medium rounded-md transition-colors">Skills</a>
         <a href="#experience" class="text-foreground/80 hover:text-primary hover:bg-primary/10 block px-3 py-2 text-base font-medium rounded-md transition-colors">Experience</a>
         <a href="#projects" class="text-foreground/80 hover:text-primary hover:bg-primary/10 block px-3 py-2 text-base font-medium rounded-md transition-colors">Projects</a>
+        <a href="#shopify-apps" class="text-foreground/80 hover:text-primary hover:bg-primary/10 block px-3 py-2 text-base font-medium rounded-md transition-colors">Shopify Apps</a>
         <a href="#contact" class="text-foreground/80 hover:text-primary hover:bg-primary/10 block px-3 py-2 text-base font-medium rounded-md transition-colors">Contact</a>
         <a href="blog.php" class="text-foreground/80 hover:text-primary hover:bg-primary/10 block px-3 py-2 text-base font-medium rounded-md transition-colors">Blog</a>
         <div class="pt-2 border-t border-border/50">
