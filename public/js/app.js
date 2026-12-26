@@ -407,6 +407,9 @@ document.addEventListener('DOMContentLoaded', function () {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('is-visible');
+                    entry.target.querySelectorAll('.card, .stat-tile').forEach((child, idx) => {
+                        child.style.transitionDelay = `${Math.min(idx * 70, 280)}ms`;
+                    });
                     entry.target.querySelectorAll('[data-count]').forEach(animateCounter);
                     obs.unobserve(entry.target);
                 }

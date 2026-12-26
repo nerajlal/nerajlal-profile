@@ -2,6 +2,8 @@
   <div class="hero-bg">
     <img src="public/assets/hero-bg.jpg" alt="Developer workspace">
     <div class="hero-scrim"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
   </div>
 
   <div class="wrap">
@@ -56,6 +58,14 @@
 
       <!-- Interactive Live API Playground -->
       <div class="hero-stage" id="hero-stage">
+        <div class="hero-float-chip hero-float-chip-top">
+          <span class="pulse-dot"></span>
+          <span>Python &middot; FastAPI &middot; Claude</span>
+        </div>
+        <div class="hero-float-chip hero-float-chip-bottom">
+          <span style="color:var(--accent); font-weight:700;">99.9%</span>
+          <span>Uptime &middot; 5 Shopify Apps</span>
+        </div>
         <div class="playground-card" id="hero-console">
           <div class="playground-head">
             <div class="console-dots"><span></span><span></span><span></span></div>
