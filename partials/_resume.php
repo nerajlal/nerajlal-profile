@@ -1,251 +1,135 @@
-<section id="resume" class="py-20 px-4 sm:px-6 lg:px-8">
-  <div class="max-w-4xl mx-auto">
-    <div class="text-center mb-12 animate-fade-in">
-      <h2 class="text-4xl sm:text-5xl font-bold mb-6 bg-gradient-primary bg-clip-text text-transparent">
-        My Resume
-      </h2>
-      <p class="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-        Here you can find a detailed overview of my skills, experience, and education.
-      </p>
-
-      <!-- Contact Info Header -->
-      <div class="mt-8 p-6 rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50">
-        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 text-left">
-          <div class="space-y-3">
-            <p class="flex items-center gap-2 text-muted-foreground">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-primary flex-shrink-0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 18.92z"/></svg>
-              <span>+91 85474 70675</span>
-            </p>
-            <p class="flex items-center gap-2 text-muted-foreground text-xs sm:text-sm">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-primary flex-shrink-0"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              <a href="mailto:nerajnerajlal@gmail.com" class="hover:text-primary transition-colors truncate">nerajnerajlal@gmail.com</a>
-            </p>
-          </div>
-          <div class="space-y-3">
-            <p class="flex items-center gap-2 text-muted-foreground text-xs sm:text-sm">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-primary flex-shrink-0"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              <a href="https://nerajlal.gecnoguru.com" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors truncate">nerajlal.gecnoguru.com</a>
-            </p>
-            <p class="flex items-center gap-2 text-muted-foreground text-xs sm:text-sm">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-primary flex-shrink-0"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-              <a href="https://github.com/nerajlal" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors truncate">github.com/nerajlal</a>
-            </p>
-          </div>
-          <div class="space-y-3">
-            <p class="flex items-center gap-2 text-muted-foreground text-xs sm:text-sm">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-primary flex-shrink-0"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-              <a href="https://linkedin.com/in/nerajlal" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors truncate">linkedin.com/in/nerajlal</a>
-            </p>
-          </div>
-        </div>
+<section id="resume" class="band" style="padding-top:7rem;">
+  <div class="wrap wrap-narrow">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:1rem; padding-bottom:1.75rem; border-bottom:2px solid var(--ink); margin-bottom:2rem;">
+      <div>
+        <div class="section-tag">Curriculum Vitae</div>
+        <h1 class="section-title" style="margin-bottom:0.25rem;">Neraj Lal S</h1>
+        <p style="color:var(--ink-2); font-size:0.98rem;">Python Backend &amp; Applied AI Engineer | Django, FastAPI, React | Claude/Gemini LLM Integration</p>
       </div>
-
-      <!-- Download Button (Disabled/Frozen) -->
-      <div class="mt-8">
-        <button
-          disabled
-          class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed bg-primary text-primary-foreground hover:bg-primary/90 h-11 px-8"
-          title="Download is temporarily unavailable"
-        >
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          Download Resume (Temporarily Unavailable)
-        </button>
+      <div class="no-print" style="display:flex; gap:0.75rem;">
+        <button onclick="window.print()" class="btn btn-primary btn-sm">Print / Save PDF</button>
+        <a href="/" class="btn btn-outline btn-sm">&larr; Portfolio</a>
       </div>
     </div>
 
-    <div class="space-y-8">
-        <!-- Professional Summary -->
-        <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6 bg-card/50 backdrop-blur-sm border-border/50">
-            <h3 class="text-2xl font-semibold mb-4">Professional Summary</h3>
-            <p class="text-muted-foreground leading-relaxed">
-                Full-Stack Engineer with 2+ years of experience architecting high-scale e-commerce solutions using Laravel and Shopify. Specialized in building AI-augmented workflows (Gemini, Claude) and multi-tenant SaaS infrastructures. Experienced in optimizing backend performance for sub-second response times and real-time data synchronization.
-            </p>
+    <div class="card card-pad" style="margin-bottom:1.5rem;">
+      <div style="display:flex; flex-wrap:wrap; gap:0.75rem 1.75rem; font-size:0.9rem; color:var(--ink-2);">
+        <span><strong>Location:</strong> Kerala, India (Open to relocate to Bengaluru)</span>
+        <span><strong>Phone:</strong> +91 85474 70675</span>
+        <span><strong>Email:</strong> <a href="mailto:nerajnerajlal@gmail.com" style="color:var(--accent);">nerajnerajlal@gmail.com</a></span>
+        <span><strong>GitHub:</strong> <a href="https://github.com/nerajlal" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">github.com/nerajlal</a></span>
+        <span><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/nerajlal" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">linkedin.com/in/nerajlal</a></span>
+        <span><strong>Web:</strong> <a href="https://nerajlal.gecnoguru.com" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">nerajlal.gecnoguru.com</a></span>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:1.5rem;">
+      <div class="card card-pad-lg">
+        <h2 style="font-family:var(--font-display); font-size:1.25rem; font-weight:700; margin-bottom:0.65rem;">Professional Summary</h2>
+        <p style="color:var(--ink-2); line-height:1.7;">
+          Python Backend &amp; Applied AI Engineer with 3+ years shipping production APIs, integrations and AI automation. At Task19 Technologies I build Shopify app features end to end and Gemini-powered automation cutting manual merchant effort by 80%, holding 99.9% uptime with sub-second responses. Builder of WritePost, a live AI content operations SaaS using Claude APIs for agencies and multi-site businesses. I work directly with clients from discovery and scoping through production rollout and support. Based in Kollam, relocating to Bengaluru; 30-day notice period.
+        </p>
+      </div>
+
+      <div class="card card-pad-lg">
+        <h2 style="font-family:var(--font-display); font-size:1.25rem; font-weight:700; margin-bottom:1rem;">Skills</h2>
+        <div style="display:flex; flex-direction:column; gap:0.75rem; font-size:0.94rem; color:var(--ink-2);">
+          <div><strong>Backend:</strong> Python, Django, FastAPI, REST APIs, GraphQL, Webhooks, OAuth2, JWT, RBAC, multi-tenant architecture</div>
+          <div><strong>Applied AI:</strong> Claude API, Gemini API, OpenAI API, LLM integration, function calling, prompt evaluation, agentic workflows</div>
+          <div><strong>Databases:</strong> PostgreSQL, MySQL, Redis caching, schema design, query optimisation</div>
+          <div><strong>Frontend &amp; DevOps:</strong> React, TypeScript, Node.js, Docker, DigitalOcean, Linux, Nginx, CI/CD, Git/GitHub, Shopify GraphQL/Polaris</div>
         </div>
+      </div>
 
-        <!-- Skills -->
-        <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6 bg-card/50 backdrop-blur-sm border-border/50">
-            <h3 class="text-2xl font-semibold mb-6">Skills</h3>
-            <div class="grid md:grid-cols-2 gap-6">
-                <div>
-                    <h4 class="text-sm font-semibold text-primary uppercase tracking-wider mb-3">Backend</h4>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">PHP (Laravel)</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Python (Django)</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Java (JDBC, Hibernate)</span>
-                    </div>
-                </div>
-                <div>
-                    <h4 class="text-sm font-semibold text-primary uppercase tracking-wider mb-3">Frontend</h4>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">React.js</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">JavaScript (ES6+)</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Tailwind CSS</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Liquid (Shopify)</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Bootstrap</span>
-                    </div>
-                </div>
-                <div>
-                    <h4 class="text-sm font-semibold text-primary uppercase tracking-wider mb-3">Shopify Ecosystem</h4>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">App Development (Laravel)</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">GraphQL</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Polaris UI</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">App Bridge</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">API</span>
-                    </div>
-                </div>
-                <div>
-                    <h4 class="text-sm font-semibold text-primary uppercase tracking-wider mb-3">AI & Automation</h4>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">LLM Integration (Gemini, OpenAI)</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Prompt Engineering</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Claude</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Cursor & Antigravity</span>
-                    </div>
-                </div>
-                <div>
-                    <h4 class="text-sm font-semibold text-primary uppercase tracking-wider mb-3">Databases</h4>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">MySQL</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">PostgreSQL</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Oracle</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Firebase</span>
-                    </div>
-                </div>
-                <div>
-                    <h4 class="text-sm font-semibold text-primary uppercase tracking-wider mb-3">Tools & Cloud</h4>
-                    <div class="flex flex-wrap gap-1.5">
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Digital Ocean</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Git/GitHub</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Docker</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Postman</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">REST APIs</span>
-                        <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">VS Code</span>
-                    </div>
-                </div>
-            </div>
+      <div class="card card-pad-lg">
+        <h2 style="font-family:var(--font-display); font-size:1.25rem; font-weight:700; margin-bottom:1.1rem;">Professional Experience</h2>
+        <div style="display:flex; flex-direction:column; gap:1.5rem;">
+          <div>
+            <h3 style="font-family:var(--font-display); font-size:1.08rem; font-weight:700;">Full-Stack Engineer | Task19 Technologies, Kerala</h3>
+            <div style="font-family:var(--font-mono); font-size:0.78rem; color:var(--ink-3); margin-bottom:0.4rem;">Jun 2025 &ndash; Present</div>
+            <ul class="bullet-list" style="margin:0;">
+              <li>Partner directly with enterprise clients to understand integration problems, define requirements, and take solutions from prototype to production rollout.</li>
+              <li>Build Shopify app features end to end: backend APIs, GraphQL, event-driven webhooks, React frontend and deployment.</li>
+              <li>Built and deployed Gemini API automations for catalog processing and sentiment analysis, cutting manual merchant operational effort by 80%.</li>
+              <li>Reduced API overhead by 40% and server traffic load by 25% through caching, indexing and query optimisation; sub-second response times.</li>
+              <li>Own deployments on DigitalOcean with Docker/Linux/Nginx, maintaining 99.9% uptime under peak load.</li>
+              <li>Communicate technical trade-offs to customer engineers and non-technical stakeholders; own production support after release.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 style="font-family:var(--font-display); font-size:1.08rem; font-weight:700;">Python Developer | Serve Techno Research, Kerala</h3>
+            <div style="font-family:var(--font-mono); font-size:0.78rem; color:var(--ink-3); margin-bottom:0.4rem;">Aug 2023 &ndash; May 2025</div>
+            <ul class="bullet-list" style="margin:0;">
+              <li>Built scalable backend web applications and REST APIs using Python, Django and MySQL for client frontends.</li>
+              <li>Designed authentication and RBAC models for secure multi-tier, multi-tenant client data separation.</li>
+              <li>Streamlined third-party data synchronisation across multi-tenant instances, cutting onboarding time and sync errors by 35%.</li>
+              <li>Built LLM prompt-engineering prototypes for automated document generation, accelerating internal delivery by 30%.</li>
+              <li>Focused on database query optimisation, clean maintainable code and high-throughput data processing.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 style="font-family:var(--font-display); font-size:1.08rem; font-weight:700;">Software Engineering Intern | Serve Techno Research, Kerala</h3>
+            <div style="font-family:var(--font-mono); font-size:0.78rem; color:var(--ink-3); margin-bottom:0.4rem;">Aug 2022 &ndash; Aug 2023</div>
+            <ul class="bullet-list" style="margin:0;">
+              <li>Engineered relational schema architectures and REST endpoints in Python/MySQL.</li>
+              <li>Implemented secure authentication logic and core business logic for multi-user client portals.</li>
+            </ul>
+          </div>
         </div>
+      </div>
 
-        <!-- Experience -->
-        <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6 bg-card/50 backdrop-blur-sm border-border/50">
-            <h3 class="text-2xl font-semibold mb-4">Work Experience</h3>
-            <div class="space-y-8">
-                <div>
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                        <h4 class="text-xl font-semibold">Full-Stack Engineer</h4>
-                    </div>
-                    <p class="text-muted-foreground text-sm mt-1">Task19 Technologies | Kerala | June 2025 - Present</p>
-                    <ul class="list-disc list-outside pl-5 text-muted-foreground mt-3 space-y-2 text-sm leading-relaxed">
-                        <li>Architected production-ready Shopify applications using Laravel and React, leveraging GraphQL and webhooks to reduce API overhead by 40% and server traffic load by 25%.</li>
-                        <li>Designed scalable e-commerce backend architectures using Laravel, enforcing clean code principles and custom integration logic to streamline performance for global enterprise clients.</li>
-                        <li>Integrated Gemini API to automate product descriptions and sentiment analysis, reducing merchant content creation time by 80% and significantly boosting workflow efficiency.</li>
-                        <li><strong>DevOps & Performance:</strong> Managed deployment pipelines on DigitalOcean; optimized server-side caching and database indexing to maintain 99.9% uptime and sub-second response times.</li>
-                    </ul>
-                </div>
-                <div>
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                        <h4 class="text-xl font-semibold">PHP Developer</h4>
-                    </div>
-                    <p class="text-muted-foreground text-sm mt-1">Serve Techno Research | Kollam, Kerala | 2024 - 2025</p>
-                    <ul class="list-disc list-outside pl-5 text-muted-foreground mt-3 space-y-2 text-sm leading-relaxed">
-                        <li>Architected dynamic web applications and scalable backend APIs using Laravel, streamlining data flow between decoupled frontends and MySQL databases.</li>
-                        <li>Accelerated development velocity within an Agile environment by leveraging advanced AI workflows to refactor legacy PHP codebases, expand unit test coverage, and automate technical documentation.</li>
-                    </ul>
-                </div>
-                <div>
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                        <h4 class="text-xl font-semibold">PHP Intern (Part-time)</h4>
-                    </div>
-                    <p class="text-muted-foreground text-sm mt-1">Serve Techno Research | Kollam, Kerala | 2022 - 2024</p>
-                    <ul class="list-disc list-outside pl-5 text-muted-foreground mt-3 space-y-2 text-sm leading-relaxed">
-                        <li>Spearheaded the development of comprehensive internal web portals and administrative applications, optimizing database schemas to handle concurrent production workloads.</li>
-                        <li>Engineered core backend architectures using PHP and MySQL with a strict focus on data integrity models, secure user authentication, and relational database normalization.</li>
-                    </ul>
-                </div>
-            </div>
+      <div class="card card-pad-lg">
+        <h2 style="font-family:var(--font-display); font-size:1.25rem; font-weight:700; margin-bottom:1.1rem;">Key Projects</h2>
+        <div style="display:flex; flex-direction:column; gap:1.35rem;">
+          <div>
+            <h3 style="font-family:var(--font-display); font-size:1.05rem; font-weight:700;">WritePost &ndash; AI Content Operations SaaS (writepost.app)</h3>
+            <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--ink-3); margin-bottom:0.35rem;">Claude API, Python, REST APIs, Shopify</div>
+            <ul class="bullet-list" style="margin:0;">
+              <li>Live SaaS for agencies and multi-site businesses managing content across client websites from one workspace.</li>
+              <li>Claude API-powered blog generation using client brand voice, products and audience context; SEO health checks and internal linking.</li>
+              <li>Editorial approval workflow, scheduling, version recovery and social repurposing for LinkedIn/Instagram/Facebook.</li>
+              <li>Project-level REST API publishing to WordPress, Shopify and custom frontends without changing existing site design.</li>
+              <li>Shopify edition (shopify.writepost.app): catalog-to-blog generation, product-page accordions and store SEO auditor.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 style="font-family:var(--font-display); font-size:1.05rem; font-weight:700;">Macoo &ndash; AI-Powered Desktop Assistant</h3>
+            <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--ink-3); margin-bottom:0.35rem;">Python, Gemini API, Function Calling, System Automation</div>
+            <ul class="bullet-list" style="margin:0;">
+              <li>Autonomous AI agent bridging natural-language voice commands to deterministic macOS automation and developer tool execution.</li>
+              <li>Intent-resolution layer with Gemini function calling and contextual memory for multi-step operations.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 style="font-family:var(--font-display); font-size:1.05rem; font-weight:700;">MetoMenu &ndash; Restaurant Management SaaS</h3>
+            <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--ink-3); margin-bottom:0.35rem;">Python, MySQL, Redis, REST APIs</div>
+            <ul class="bullet-list" style="margin:0;">
+              <li>Multi-tenant SaaS backend with schema-level tenant isolation and granular RBAC; tenant onboarding time cut by 50%.</li>
+              <li>Real-time order workflows and analytics dashboards; Redis caching for sub-second responses.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 style="font-family:var(--font-display); font-size:1.05rem; font-weight:700;">Profit Saver &ndash; E-commerce Loyalty Integration</h3>
+            <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--ink-3); margin-bottom:0.35rem;">React, GraphQL, Shopify APIs, Webhooks</div>
+            <ul class="bullet-list" style="margin:0;">
+              <li>Event-driven webhook pipeline syncing real-time order data for rewards/membership tracking, preventing duplicate redemptions.</li>
+            </ul>
+          </div>
         </div>
+      </div>
 
-        <!-- Key Projects -->
-        <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6 bg-card/50 backdrop-blur-sm border-border/50">
-            <h3 class="text-2xl font-semibold mb-6">Key Projects</h3>
-            <div class="space-y-6">
-                <div>
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                        <h4 class="text-lg font-semibold">Maco: AI-Powered macOS Assistant</h4>
-                        <div class="flex flex-wrap gap-1 mt-1 sm:mt-0">
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Python</span>
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">OS APIs</span>
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Gemini API</span>
-                        </div>
-                    </div>
-                    <ul class="list-disc list-outside pl-5 text-muted-foreground space-y-1.5 text-sm leading-relaxed">
-                        <li>Architected a native-behaving system automation tool using Python to execute deep OS-level developer workflows and media control via voice.</li>
-                        <li>Integrated Gemini API to interpret abstract natural language commands, mapping intent to proactive system toggles and window management.</li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                        <h4 class="text-lg font-semibold">MetoMenu (SaaS / Restaurant OS)</h4>
-                        <div class="flex flex-wrap gap-1 mt-1 sm:mt-0">
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Laravel</span>
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">MySQL</span>
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Tailwind CSS</span>
-                        </div>
-                    </div>
-                    <ul class="list-disc list-outside pl-5 text-muted-foreground space-y-1.5 text-sm leading-relaxed">
-                        <li>Architected a multi-tenant SaaS infrastructure supporting multiple restaurants, implementing a custom RBAC system that reduced onboarding time by 50%.</li>
-                        <li>Built a custom dashboard for restaurant owners to manage menus and analyze customer preferences in real-time.</li>
-                    </ul>
-                </div>
-
-                <div>
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                        <h4 class="text-lg font-semibold">Profit Saver (Shopify App)</h4>
-                        <div class="flex flex-wrap gap-1 mt-1 sm:mt-0">
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">React</span>
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Laravel</span>
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">GraphQL</span>
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Polaris</span>
-                        </div>
-                    </div>
-                    <ul class="list-disc list-outside pl-5 text-muted-foreground space-y-1.5 text-sm leading-relaxed">
-                        <li>Created a high-tier loyalty application that automates reward delivery and provides comprehensive campaign analytics.</li>
-                        <li>Implemented secure webhook handling to sync order data and prevent fraudulent voucher claims.</li>
-                    </ul>
-                </div>
-
-                <div>
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                        <h4 class="text-lg font-semibold">Learning Management System (LMS)</h4>
-                        <div class="flex flex-wrap gap-1 mt-1 sm:mt-0">
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">Laravel</span>
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">MySQL</span>
-                            <span class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs border-border bg-secondary/30 text-muted-foreground">JavaScript</span>
-                        </div>
-                    </div>
-                    <ul class="list-disc list-outside pl-5 text-muted-foreground space-y-1.5 text-sm leading-relaxed">
-                        <li>Architected a three-tier portal (Admin/Instructor/Student) with robust Role-Based Access Control (RBAC) and secure file handling for educational resources.</li>
-                        <li>Deployed robust features for course enrollment, progress tracking, and secure file handling, ensuring high performance under concurrent user loads.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <!-- Education -->
-        <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6 bg-card/50 backdrop-blur-sm border-border/50">
-            <h3 class="text-2xl font-semibold mb-4">Education</h3>
-            <div class="space-y-4">
-                <div>
-                    <h4 class="text-xl font-semibold">Master of Computer Applications (MCA)</h4>
-                    <p class="text-muted-foreground">Sree Narayana Institute of Technology (University of Kerala) | 2022 – 2024</p>
-                </div>
-                <div>
-                    <h4 class="text-xl font-semibold">B.Sc. Computer Science</h4>
-                    <p class="text-muted-foreground">IHRD College of Applied Science (University of Kerala) | 2019 – 2022</p>
-                </div>
-            </div>
-        </div>
+      <div class="card card-pad-lg">
+        <h2 style="font-family:var(--font-display); font-size:1.25rem; font-weight:700; margin-bottom:0.85rem;">Education</h2>
+        <ul class="bullet-list" style="margin:0;">
+          <li><strong>Master of Computer Applications (MCA)</strong>, Sree Narayana Institute of Technology, University of Kerala (2022 &ndash; 2024)</li>
+          <li><strong>B.Sc. Computer Science</strong>, IHRD College of Applied Science, University of Kerala (2019 &ndash; 2022)</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>

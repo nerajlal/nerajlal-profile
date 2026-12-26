@@ -1,254 +1,99 @@
-<section id="experience" class="py-20 px-4 sm:px-6 lg:px-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="text-center mb-16 animate-fade-in">
-      <h2 class="text-4xl sm:text-5xl font-bold mb-6 bg-gradient-primary bg-clip-text text-transparent">
-        Experience & Achievements
-      </h2>
-      <p class="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-        A timeline of my professional career, focusing on backend optimization, SaaS development, and e-commerce applications.
-      </p>
+<section id="experience" class="band band-soft">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-tag">Career &amp; Education</div>
+      <h2 class="section-title">Professional Experience</h2>
+      <p class="section-desc">Select a role to view responsibilities, engineering impact, and stack.</p>
     </div>
 
-    <div class="grid lg:grid-cols-3 gap-8">
-      <!-- Experience Timeline -->
-      <div class="lg:col-span-2 space-y-6">
-        <h3 class="text-2xl font-semibold mb-6 flex items-center gap-3">
-          <!-- Icon: Building -->
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-primary"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
-          Professional Experience
-        </h3>
+    <div class="explorer reveal">
+      <div class="explorer-nav" role="tablist" aria-label="Work experience">
+        <button class="explorer-btn is-active" data-exp-tab="task19">
+          <div style="font-family:var(--font-mono); font-size:0.74rem; color:var(--accent);">Jun 2025 &ndash; Present</div>
+          <div style="font-weight:700; font-size:0.98rem;">Task19 Technologies</div>
+          <div style="font-size:0.82rem; color:var(--ink-3);">Full-Stack Engineer</div>
+        </button>
+        <button class="explorer-btn" data-exp-tab="serve-ft">
+          <div style="font-family:var(--font-mono); font-size:0.74rem; color:var(--ink-3);">Aug 2023 &ndash; May 2025</div>
+          <div style="font-weight:700; font-size:0.98rem;">Serve Techno Research</div>
+          <div style="font-size:0.82rem; color:var(--ink-3);">Python Developer</div>
+        </button>
+        <button class="explorer-btn" data-exp-tab="serve-intern">
+          <div style="font-family:var(--font-mono); font-size:0.74rem; color:var(--ink-3);">Aug 2022 &ndash; Aug 2023</div>
+          <div style="font-weight:700; font-size:0.98rem;">Serve Techno Research</div>
+          <div style="font-size:0.82rem; color:var(--ink-3);">Software Engineering Intern</div>
+        </button>
+      </div>
 
-        <!-- Experience 1 -->
-        <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 animate-slide-up group" style="animation-delay: 0ms;">
-          <div class="flex flex-col space-y-1.5 p-6">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <h3 class="text-xl group-hover:text-primary transition-colors text-2xl font-semibold leading-none tracking-tight">Full-Stack Engineer</h3>
-              <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-foreground self-start sm:self-center">Full-time</div>
-            </div>
-            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-muted-foreground text-sm mt-2">
-              <div class="flex items-center gap-1">
-                <!-- Icon: Building -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
-                <span class="font-medium">Task19 Technologies</span>
-              </div>
-              <div class="flex items-center gap-1">
-                <!-- Icon: Calendar -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
-                <span>June 2025 - Present</span>
-              </div>
-              <div class="flex items-center gap-1">
-                <!-- Icon: MapPin -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                <span>Kerala</span>
-              </div>
-            </div>
-          </div>
-          <div class="p-6 pt-0">
-            <ul class="space-y-2 mb-4">
-              <li class="text-muted-foreground flex items-start gap-2">
-                <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-                Architected production-ready Shopify applications using Laravel and React, leveraging GraphQL and webhooks to reduce API overhead by 40% and server traffic load by 25%.
-              </li>
-              <li class="text-muted-foreground flex items-start gap-2">
-                <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-                Designed scalable e-commerce backend architectures using Laravel, enforcing clean code principles and custom integration logic to streamline performance for global enterprise clients.
-              </li>
-              <li class="text-muted-foreground flex items-start gap-2">
-                <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-                Integrated Gemini API to automate product descriptions and sentiment analysis, reducing merchant content creation time by 80% and significantly boosting workflow efficiency.
-              </li>
-              <li class="text-muted-foreground flex items-start gap-2">
-                <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-                <strong>DevOps & Performance:</strong> Managing deployment pipelines on Digital Ocean; optimized server-side caching and database indexing to maintain 99.9% uptime and sub-second response times.
-              </li>
-            </ul>
-            <div class="flex flex-wrap gap-2">
-              <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">Laravel</div>
-              <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">React</div>
-              <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">GraphQL</div>
-              <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">Shopify</div>
-              <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">Gemini API</div>
-              <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">DigitalOcean</div>
-            </div>
+      <div class="card card-pad-lg">
+        <div class="explorer-panel" data-exp-panel="task19">
+          <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--accent); margin-bottom:0.4rem;">Kerala &middot; Jun 2025 &ndash; Present</div>
+          <h3 style="font-family:var(--font-display); font-size:1.45rem; font-weight:700;">Full-Stack Engineer &mdash; Task19 Technologies</h3>
+          <ul class="bullet-list">
+            <li>Partner directly with enterprise clients to understand integration problems, define requirements, and take solutions from prototype to production rollout.</li>
+            <li>Build Shopify app features end to end: backend APIs, GraphQL, event-driven webhooks, React frontend, and deployment.</li>
+            <li>Built and deployed Gemini API automations for catalog processing and sentiment analysis, cutting manual merchant operational effort by 80%.</li>
+            <li>Reduced API overhead by 40% and server traffic load by 25% through caching, indexing, and query optimisation; sub-second response times.</li>
+            <li>Own deployments on DigitalOcean with Docker/Linux/Nginx, maintaining 99.9% uptime under peak load.</li>
+            <li>Communicate technical trade-offs to customer engineers and non-technical stakeholders; own production support after release.</li>
+          </ul>
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+            <span class="tag">Shopify GraphQL/Polaris</span><span class="tag">React</span><span class="tag">Gemini API</span><span class="tag">Webhooks</span><span class="tag">Docker / Nginx</span><span class="tag">DigitalOcean</span>
           </div>
         </div>
-        <!-- Experience 2 -->
-        <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 animate-slide-up group" style="animation-delay: 150ms;">
-          <div class="flex flex-col space-y-1.5 p-6">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <h3 class="text-xl group-hover:text-primary transition-colors text-2xl font-semibold leading-none tracking-tight">PHP Developer</h3>
-              <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-foreground self-start sm:self-center">Full-time</div>
-            </div>
-            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-muted-foreground text-sm mt-2">
-              <div class="flex items-center gap-1">
-                <!-- Icon: Building -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
-                <span class="font-medium">Serve Techno Research</span>
-              </div>
-              <div class="flex items-center gap-1">
-                <!-- Icon: Calendar -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
-                <span>2024 - 2025</span>
-              </div>
-              <div class="flex items-center gap-1">
-                <!-- Icon: MapPin -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                <span>Kollam, Kerala</span>
-              </div>
-            </div>
-          </div>
-          <div class="p-6 pt-0">
-            <ul class="space-y-2 mb-4">
-              <li class="text-muted-foreground flex items-start gap-2">
-                <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-                Architected dynamic web applications and scalable backend APIs using Laravel, streamlining data flow between decoupled frontends and MySQL databases.
-              </li>
-              <li class="text-muted-foreground flex items-start gap-2">
-                <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-                Accelerated development velocity within an Agile environment by leveraging advanced AI workflows to refactor legacy PHP codebases, expand unit test coverage, and automate technical documentation.
-              </li>
-            </ul>
-            <div class="flex flex-wrap gap-2">
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">PHP</div>
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">Laravel</div>
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">MySQL</div>
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">Git</div>
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">Agile</div>
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">AI Workflows</div>
-            </div>
+
+        <div class="explorer-panel" data-exp-panel="serve-ft" style="display:none;">
+          <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--ink-3); margin-bottom:0.4rem;">Kerala &middot; Aug 2023 &ndash; May 2025</div>
+          <h3 style="font-family:var(--font-display); font-size:1.45rem; font-weight:700;">Python Developer &mdash; Serve Techno Research</h3>
+          <ul class="bullet-list">
+            <li>Built scalable backend web applications and REST APIs using Python, Django, and MySQL for client frontends.</li>
+            <li>Designed authentication and RBAC models for secure multi-tier, multi-tenant client data separation.</li>
+            <li>Streamlined third-party data synchronisation across multi-tenant instances, cutting onboarding time and sync errors by 35%.</li>
+            <li>Built LLM prompt-engineering prototypes for automated document generation, accelerating internal delivery by 30%.</li>
+            <li>Focused on database query optimisation, clean maintainable code, and high-throughput data processing.</li>
+          </ul>
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+            <span class="tag">Python</span><span class="tag">Django</span><span class="tag">MySQL</span><span class="tag">RBAC</span><span class="tag">REST APIs</span><span class="tag">LLM Prompts</span>
           </div>
         </div>
-        <!-- Experience 3 -->
-        <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 animate-slide-up group" style="animation-delay: 300ms;">
-          <div class="flex flex-col space-y-1.5 p-6">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <h3 class="text-xl group-hover:text-primary transition-colors text-2xl font-semibold leading-none tracking-tight">PHP Intern (Part-time)</h3>
-              <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-foreground self-start sm:self-center">Part-time</div>
-            </div>
-            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-muted-foreground text-sm mt-2">
-              <div class="flex items-center gap-1">
-                <!-- Icon: Building -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
-                <span class="font-medium">Serve Techno Research</span>
-              </div>
-              <div class="flex items-center gap-1">
-                <!-- Icon: Calendar -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
-                <span>2022 - 2024</span>
-              </div>
-              <div class="flex items-center gap-1">
-                <!-- Icon: MapPin -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                <span>Kollam, Kerala</span>
-              </div>
-            </div>
-          </div>
-          <div class="p-6 pt-0">
-            <ul class="space-y-2 mb-4">
-              <li class="text-muted-foreground flex items-start gap-2">
-                <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-                Spearheaded the development of comprehensive internal web portals and administrative applications, optimizing database schemas to handle concurrent production workloads.
-              </li>
-              <li class="text-muted-foreground flex items-start gap-2">
-                <span class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-                Engineered core backend architectures using PHP and MySQL with a strict focus on data integrity models, secure user authentication, and relational database normalization.
-              </li>
-            </ul>
-            <div class="flex flex-wrap gap-2">
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">PHP</div>
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">MySQL</div>
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">Database Normalization</div>
-                <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-xs">User Authentication</div>
-            </div>
+
+        <div class="explorer-panel" data-exp-panel="serve-intern" style="display:none;">
+          <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--ink-3); margin-bottom:0.4rem;">Kerala &middot; Aug 2022 &ndash; Aug 2023</div>
+          <h3 style="font-family:var(--font-display); font-size:1.45rem; font-weight:700;">Software Engineering Intern &mdash; Serve Techno Research</h3>
+          <ul class="bullet-list">
+            <li>Engineered relational schema architectures and REST endpoints in Python/MySQL.</li>
+            <li>Implemented secure authentication logic and core business logic for multi-user client portals.</li>
+          </ul>
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+            <span class="tag">Python</span><span class="tag">MySQL</span><span class="tag">REST Endpoints</span><span class="tag">Schema Design</span>
           </div>
         </div>
       </div>
+    </div>
 
-      <!-- Achievements Sidebar -->
-      <div class="space-y-6">
-        <h3 class="text-2xl font-semibold mb-6 flex items-center gap-3">
-          <!-- Icon: Award -->
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-primary"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-          Key Achievements
-        </h3>
-
-        <div class="space-y-4">
-          <!-- Achievement 1 -->
-          <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 animate-slide-up group" style="animation-delay: 600ms;">
-            <div class="p-4">
-              <div class="flex items-start gap-3">
-                <!-- Icon: Award -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-primary mt-1 group-hover:scale-110 transition-transform"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                <div class="flex-1">
-                  <h4 class="font-semibold mb-1">Winner - 24-hour Hackathon</h4>
-                  <p class="text-sm text-muted-foreground mb-1">IEDC Kerala</p>
-                  <p class="text-xs text-muted-foreground">2023</p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- Achievement 2 -->
-          <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 animate-slide-up group" style="animation-delay: 750ms;">
-            <div class="p-4">
-              <div class="flex items-start gap-3">
-                <!-- Icon: Award -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-primary mt-1 group-hover:scale-110 transition-transform"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                <div class="flex-1">
-                  <h4 class="font-semibold mb-1">Campus Ambassador</h4>
-                  <p class="text-sm text-muted-foreground mb-1">Devtown, GDSC, Microsoft Learn</p>
-                  <p class="text-xs text-muted-foreground">2023</p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- Achievement 3 -->
-          <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 animate-slide-up group" style="animation-delay: 900ms;">
-            <div class="p-4">
-              <div class="flex items-start gap-3">
-                <!-- Icon: Award -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-primary mt-1 group-hover:scale-110 transition-transform"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                <div class="flex-1">
-                  <h4 class="font-semibold mb-1">Freecodecamp Certifications</h4>
-                  <p class="text-sm text-muted-foreground mb-1">Freecodecamp.org</p>
-                  <p class="text-xs text-muted-foreground">2023</p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- Achievement 4 -->
-          <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 animate-slide-up group" style="animation-delay: 1050ms;">
-            <div class="p-4">
-              <div class="flex items-start gap-3">
-                <!-- Icon: Award -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-primary mt-1 group-hover:scale-110 transition-transform"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                <div class="flex-1">
-                  <h4 class="font-semibold mb-1">2nd Place - Coding & Debugging Challenge</h4>
-                  <p class="text-sm text-muted-foreground mb-1">Regional Tech Competition</p>
-                  <p class="text-xs text-muted-foreground">2022</p>
-                </div>
-              </div>
-            </div>
-          </div>
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="card card-interactive card-pad-lg">
+        <div class="section-tag" style="margin-bottom:1rem;">Education</div>
+        <div style="padding-bottom:1rem; margin-bottom:1rem; border-bottom:1px solid var(--border);">
+          <h4 style="font-family:var(--font-display); font-weight:700;">Master of Computer Applications (MCA)</h4>
+          <p style="font-size:0.88rem; color:var(--ink-2);">Sree Narayana Institute of Technology, University of Kerala</p>
+          <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--ink-3);">2022 &ndash; 2024</span>
         </div>
-
-        <!-- Education -->
-        <div class="mt-12">
-          <h3 class="text-xl font-semibold mb-4">Education</h3>
-          <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 mb-4">
-            <div class="p-4">
-              <h4 class="font-semibold">Master of Computer Applications (MCA)</h4>
-              <p class="text-sm text-muted-foreground">Sree Narayana Institute of Technology, Kollam (University of Kerala)</p>
-              <p class="text-xs text-muted-foreground">2022 - 2024</p>
-            </div>
-          </div>
-          <div class="rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50">
-            <div class="p-4">
-              <h4 class="font-semibold">B.Sc. Computer Science</h4>
-              <p class="text-sm text-muted-foreground">IHRD College of Applied Science, Kundara (University of Kerala)</p>
-              <p class="text-xs text-muted-foreground">2019 - 2022</p>
-            </div>
-          </div>
+        <div>
+          <h4 style="font-family:var(--font-display); font-weight:700;">B.Sc. Computer Science</h4>
+          <p style="font-size:0.88rem; color:var(--ink-2);">IHRD College of Applied Science, University of Kerala</p>
+          <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--ink-3);">2019 &ndash; 2022</span>
         </div>
+      </div>
+
+      <div class="card card-interactive card-pad-lg">
+        <div class="section-tag" style="margin-bottom:1rem;">Availability &amp; Location</div>
+        <ul class="bullet-list" style="margin:0;">
+          <li><strong>Current Base:</strong> Kollam, Kerala, India</li>
+          <li><strong>Relocation:</strong> Open to relocate to Bengaluru</li>
+          <li><strong>Notice Period:</strong> 30 days</li>
+          <li><strong>Focus:</strong> Python Backend, Applied AI (Claude/Gemini), Multi-Tenant SaaS &amp; Shopify</li>
+        </ul>
       </div>
     </div>
   </div>

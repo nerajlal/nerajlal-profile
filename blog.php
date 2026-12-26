@@ -1,5 +1,4 @@
 <?php
-// Placeholder data for blog posts
 $posts = [
     1 => [
         'title' => 'My Journey into PHP Development',
@@ -33,32 +32,31 @@ $posts = [
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog - Neraj Lal S</title>
+    <link rel="icon" href="public/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="public/assets/avatar-3d.jpg">
     <link rel="stylesheet" href="public/css/style.css">
 </head>
-<body class="bg-background text-foreground">
+<body>
 
     <?php include 'partials/_navigation.php'; ?>
 
     <main>
-        <section id="blog-page" class="py-20 px-4 sm:px-6 lg:px-8">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-center mb-16 animate-fade-in">
-                    <h2 class="text-4xl sm:text-5xl font-bold mb-6 bg-gradient-primary bg-clip-text text-transparent">
-                        Blog
-                    </h2>
-                    <p class="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                        My thoughts and experiences in the world of web development.
-                    </p>
+        <section id="blog-page" class="band" style="padding-top:3.5rem;">
+            <div class="wrap wrap-narrow">
+                <div style="margin-bottom:2.25rem;">
+                    <div class="section-kicker">Writing</div>
+                    <h1 class="section-heading">Notes &amp; Articles</h1>
                 </div>
 
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-list">
                     <?php foreach ($posts as $id => $post): ?>
-                        <a href="post?id=<?php echo $id; ?>" class="block rounded-lg border bg-card text-card-foreground shadow-sm bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/30 hover:shadow-glow transition-all duration-300 overflow-hidden group">
-                            <div class="p-6">
-                                <h3 class="text-xl font-semibold mb-2 group-hover:text-primary transition-colors"><?php echo htmlspecialchars($post['title']); ?></h3>
-                                <p class="text-muted-foreground text-sm mb-4"><?php echo htmlspecialchars($post['date']); ?></p>
-                                <p class="text-muted-foreground"><?php echo htmlspecialchars($post['excerpt']); ?></p>
+                        <a href="post?id=<?php echo $id; ?>" class="project-row" style="grid-template-columns:160px 1fr auto;">
+                            <div class="project-num"><?php echo htmlspecialchars($post['date']); ?></div>
+                            <div>
+                                <h2 class="project-name" style="font-size:1.35rem;"><?php echo htmlspecialchars($post['title']); ?></h2>
+                                <p class="project-summary" style="margin-bottom:0;"><?php echo htmlspecialchars($post['excerpt']); ?></p>
                             </div>
+                            <span class="project-action">Read &rarr;</span>
                         </a>
                     <?php endforeach; ?>
                 </div>
