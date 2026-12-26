@@ -34,7 +34,7 @@ $posts = [
     <title>Blog - Neraj Lal S</title>
     <link rel="icon" href="public/favicon.png" type="image/png">
     <link rel="apple-touch-icon" href="public/assets/avatar-3d.jpg">
-    <link rel="stylesheet" href="public/css/style.css">
+    <link rel="stylesheet" href="public/css/style.css?v=<?php echo filemtime(__DIR__ . '/public/css/style.css'); ?>">
 </head>
 <body>
 
@@ -66,6 +66,6 @@ $posts = [
 
     <?php include 'partials/_footer.php'; ?>
 
-    <script src="public/js/app.js"></script>
+    <script src="public/js/app.js?v=<?php echo filemtime(__DIR__ . '/public/js/app.js'); ?>"></script>
 </body>
 </html>
